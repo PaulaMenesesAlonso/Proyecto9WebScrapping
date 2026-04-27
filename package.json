@@ -1,0 +1,21 @@
+{
+  "name": "proyecto9webscrapping",
+  "version": "1.0.0",
+  "description": "Proyecto de web scraping con Puppeteer que extrae nombre, precio e imagen de los productos de Books to Scrape y genera un archivo products.json.",
+  "main": "index.js",
+  "scripts": {
+    "scrape": "node index.js"
+  },
+  "keywords": [
+    "web-scraping",
+    "puppeteer",
+    "nodejs",
+    "javascript",
+    "json"
+  ],
+  "author": "Paula Meneses Alonso",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.42.0"
+  }
+}
